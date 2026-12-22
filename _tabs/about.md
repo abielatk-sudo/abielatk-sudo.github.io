@@ -1,3 +1,9 @@
+---
+title: About
+icon: fas fa-info-circle
+order: 4
+---
+
 # À propos de moi
 
 Bienvenue sur **Sh4d0w**, mon espace dédié à la cybersécurité et à l'apprentissage informatique.
