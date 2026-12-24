@@ -3,7 +3,7 @@ title: "HTB - Horizontall"
 date: 2026-12-24 04:00:00 +0100
 categories: [HackTheBox, Linux]
 tags: [htb, easy, strapi, laravel, nosql-injection, ssh-tunnel]
-path: assets/img/htb/horizontal/horizontal-cover.png
+image: /assets/img/htb/horizontal/horizontal-cover.png
 ---
 ## Infos
 
