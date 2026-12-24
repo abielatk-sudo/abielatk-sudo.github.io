@@ -10,7 +10,12 @@ tags: [htb, easy, strapi, laravel, nosql-injection, ssh-tunnel]
 |:------|:-----------|:---------------|
 | Linux | Easy       | 10.129.104.194 |
 
+
+
+
 ![HTB Horizontall](/assets/img/htb/horizontal/horizontal-cover.png)
+
+
 ## Reconnaissance
 
 ```bash
